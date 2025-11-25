@@ -13,37 +13,39 @@ function Home2() {
               LET ME <span className="purple"> INTRODUCE </span> MYSELF
             </h1>
             <p className="home-about-body">
-              I’m a Software Engineer who loves transforming ideas into
-              reliable, scalable products. Over time, I’ve explored several
-              technologies and found my passion in building high-performance
-              systems and intuitive user experiences.
+              I’m a Born again christian who  received a call to serve God in Cambodia
+               south East Asia Mission Field.(neighbouring Vietnam
+               ), where He took me in His own ways and lived and served.
               <br />
               <br />
-              I’m proficient in
+              I first served as follows
               <i>
                 <b className="purple">
                   {" "}
-                  JavaScript, C++, Rust, Node.js, and Java{" "}
+                  NOV. 2006-JAN.2015{" "}
                 </b>
               </i>
-              — and I enjoy working across both backend and frontend stacks.
+              Then
               <br />
               <br />
-              My key areas of interest include developing
+              proceeded
               <i>
                 <b className="purple">
                   {" "}
-                  Web Applications, Blockchain Solutions,{" "}
+                  December, 2019- to date{" "}
                 </b>
               </i>
-              and exploring new ways to bridge on-chain and off-chain systems.
+              The official religion of Cambodia is Budhism.As per recent religious polls by 
+              Joshua project.org as per 6th June,2023.
               <br />
               <br />
-              Whenever possible, I love building projects with
-              <b className="purple"> Node.js </b> and modern frameworks like{" "}
+              Also the fate of Cambodia shocked the world when the radical communist
+              <b className="purple"> Khmer Rouge </b>under its leader Pol pot,seized power
+              in{" "}
               <i>
-                <b className="purple">React.js</b> and{" "}
-                <b className="purple">Next.js</b>.
+                <b className="purple">1975-1900</b> after 17 years of guerilla warfare killing over
+                1.7m.Peace has reigned in Cambodia since{" "}
+                <b className="purple">1998</b>.
               </i>
             </p>
           </Col>
